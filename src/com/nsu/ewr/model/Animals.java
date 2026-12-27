@@ -18,7 +18,7 @@ public class Animals {
         this.animalSpecies = animalSpecies;
     }
 
-    // Getters
+    
     public String getAnimalID() {
         return animalID;
     }
@@ -31,7 +31,7 @@ public class Animals {
         return animalSpecies;
     }
 
-    // Setters
+    
     public void setAnimalID(String animalID) {
         this.animalID = animalID;
     }
@@ -44,7 +44,7 @@ public class Animals {
         this.animalSpecies = animalSpecies;
     }
 
-    // Display animal information
+   
     @Override
     public String toString() {
         return animalID + " - " + animalName + " (" + animalSpecies + ")";

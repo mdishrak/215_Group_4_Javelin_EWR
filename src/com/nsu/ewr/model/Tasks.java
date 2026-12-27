@@ -7,7 +7,7 @@ public class Tasks {
     private int taskDur;
     private String taskTime;
 
-    // Constructor
+    
     public Tasks(String taskID, String taskDesc, int taskDur, String taskTime) {
         this.taskID = taskID;
         this.taskDesc = taskDesc;
@@ -15,7 +15,7 @@ public class Tasks {
         this.taskTime = taskTime;
     }
 
-    // Getters
+  
     public String getTaskID() {
         return taskID;
     }
@@ -32,7 +32,7 @@ public class Tasks {
         return taskTime;
     }
 
-    // Setters
+
     public void setTaskID(String taskID) {
         this.taskID = taskID;
     }
@@ -49,7 +49,7 @@ public class Tasks {
         this.taskTime = taskTime;
     }
 
-    // Display task information
+
     @Override
     public String toString() {
         return taskID + " - " + taskDesc + ", "

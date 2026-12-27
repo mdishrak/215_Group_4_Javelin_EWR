@@ -7,7 +7,7 @@ public class Treatments {
     private String taskID;
     private String startTime;
 
-    // Constructor
+
     public Treatments(String treatID, String aniID, String taskID, String startTime) {
         this.treatID = treatID;
         this.aniID = aniID;
@@ -15,7 +15,7 @@ public class Treatments {
         this.startTime = startTime;
     }
 
-    // Getters
+    
     public String getTreatID() {
         return treatID;
     }
@@ -32,7 +32,7 @@ public class Treatments {
         return startTime;
     }
 
-    // Setters
+    
     public void setTreatID(String treatID) {
         this.treatID = treatID;
     }
@@ -49,7 +49,7 @@ public class Treatments {
         this.startTime = startTime;
     }
 
-    // Display treatment information
+    
     @Override
     public String toString() {
         return "Treatment ID: " + treatID
