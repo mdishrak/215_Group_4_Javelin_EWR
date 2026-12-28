@@ -23,7 +23,7 @@ public class FileManager {
     private static final String TASKS_FILE = DATA_FOLDER + "tasks.txt";
     private static final String TREATMENTS_FILE = DATA_FOLDER + "treatments.txt";
 
-    // Create the data folder and text files if they do not exist
+  
     public void initializeFiles() {
 
         File folder = new File(DATA_FOLDER);
@@ -42,7 +42,7 @@ public class FileManager {
         }
     }
 
-    // Read animals from animals.txt
+  
     public ArrayList<Animals> readAnimals() {
 
         ArrayList<Animals> animalsList = new ArrayList<>();
@@ -73,7 +73,7 @@ public class FileManager {
         return animalsList;
     }
 
-    // Save animals to animals.txt
+   
     public void saveAnimals(ArrayList<Animals> animalsList) {
 
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(ANIMALS_FILE))) {
@@ -94,7 +94,7 @@ public class FileManager {
         }
     }
 
-    // Read tasks from tasks.txt
+  
     public ArrayList<Tasks> readTasks() {
 
         ArrayList<Tasks> tasksList = new ArrayList<>();
@@ -132,7 +132,7 @@ public class FileManager {
         return tasksList;
     }
 
-    // Save tasks to tasks.txt
+
     public void saveTasks(ArrayList<Tasks> tasksList) {
 
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(TASKS_FILE))) {
@@ -154,7 +154,7 @@ public class FileManager {
         }
     }
 
-    // Read treatments from treatments.txt
+  
     public ArrayList<Treatments> readTreatments() {
 
         ArrayList<Treatments> treatmentsList = new ArrayList<>();
@@ -187,7 +187,7 @@ public class FileManager {
         return treatmentsList;
     }
 
-    // Save treatments to treatments.txt
+   
     public void saveTreatments(ArrayList<Treatments> treatmentsList) {
 
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(TREATMENTS_FILE))) {

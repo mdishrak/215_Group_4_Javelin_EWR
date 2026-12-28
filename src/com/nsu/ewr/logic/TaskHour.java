@@ -10,13 +10,13 @@ public class TaskHour {
     private int hour;
     private ArrayList<Treatments> tasks;
 
-    // Constructor
+    
     public TaskHour(int hour) {
         this.hour = hour;
         this.tasks = new ArrayList<>();
     }
 
-    // Add a treatment to this hour
+    
     public boolean addTaskToHour(Treatments treatment) {
 
         if (tasks.size() >= 5) {
@@ -27,12 +27,12 @@ public class TaskHour {
         return true;
     }
 
-    // Check whether this hour has any tasks
+   
     public boolean isTasksEmpty() {
         return tasks.isEmpty();
     }
 
-    // Display the schedule for this hour
+   
     public void printHourSchedule() {
 
         System.out.println("\n========== " + hour + ":00 ==========");
@@ -47,7 +47,7 @@ public class TaskHour {
         }
     }
 
-    // Getter
+
     public int getHour() {
         return hour;
     }
