@@ -1,6 +1,8 @@
 package com.nsu.ewr.logic;
 
 import com.nsu.ewr.model.Treatments;
+import com.nsu.ewr.model.Animals;
+import com.nsu.ewr.model.Tasks;
 import java.util.ArrayList;
 
 public class TaskHour {
