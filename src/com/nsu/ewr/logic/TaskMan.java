@@ -10,14 +10,13 @@ public class TaskMan {
     private ArrayList<Treatments> requiredTasksList;
     private ArrayList<Treatments> leftoutTasksList;
 
-    // Constructor
     public TaskMan(ArrayList<Treatments> treatments) {
 
         this.requiredTasksList = treatments;
         this.leftoutTasksList = new ArrayList<>();
     }
 
-    // Create the daily schedule
+    
     public void makeSchedule() {
 
         TreeMap<Integer, TaskHour> hoursList = new TreeMap<>();
@@ -55,7 +54,7 @@ public class TaskMan {
             }
         }
 
-        // Display all scheduled hours
+        
         for (TaskHour taskHour : hoursList.values()) {
 
             if (!taskHour.isTasksEmpty()) {
@@ -63,7 +62,7 @@ public class TaskMan {
             }
         }
 
-        // Display treatments that could not be scheduled
+        
         if (!leftoutTasksList.isEmpty()) {
 
             System.out.println("\n========== UNSCHEDULED TREATMENTS ==========");
@@ -74,7 +73,7 @@ public class TaskMan {
         }
     }
 
-    // Get treatments that could not be scheduled
+    
     public ArrayList<Treatments> getLeftoutTasksList() {
         return leftoutTasksList;
     }
